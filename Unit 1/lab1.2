@@ -1,0 +1,57 @@
+Aim
+To create and run the first Android application using Java in Android Studio.
+
+Steps
+Open Android Studio.
+
+Click on New Project.
+
+Select Empty Views Activity.
+
+Enter the following details:
+
+Name: MyFirstApp
+
+Language: Java
+
+Minimum SDK: Select the required SDK version.
+
+Click Finish.
+
+Open the MainActivity.java file.
+
+Write the following code:
+
+package com.example.myfirstapp;
+
+import android.os.Bundle;
+import android.widget.TextView;
+import android.app.Activity;
+import android.view.Gravity;
+
+public class MainActivity extends Activity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        TextView textView = new TextView(this);
+
+        textView.setText("Hello World!");
+        textView.setTextSize(25);
+        textView.setGravity(Gravity.CENTER);
+
+        setContentView(textView);
+    }
+}
+
+Steps to Run
+Save the program.
+
+Click the Run (▶) button.
+
+Select an Android Emulator.
+
+Wait for the application to install.
+
+The app will display Hello World! on the screen.
